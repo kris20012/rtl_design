@@ -19,3 +19,9 @@ Repo to practice SystemVerilog RTL implementations, behavioural models, testbenc
 | GTKWave | Waveform visualization |
 | Python | Design analysis and automation |
 | Git / GitHub | Version control and documentation |
+
+## RTL Design Implementations
+
+| Design | Description | Documentation |
+|--------|-------------|---------------|
+| 2:1 Multiplexer | Selects one of two input signals | [README](01_multiplexer/README.md) |
