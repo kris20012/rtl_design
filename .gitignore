@@ -1,0 +1,16 @@
+# Simulation outputs
+*.vcd
+*.fst
+
+# Compiled simulation executables
+mux_sim
+*.out
+*.o
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor files
+.DS_Store
+.vscode/
